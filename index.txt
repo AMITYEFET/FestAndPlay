@@ -1,8 +1,8 @@
-IMPO=Important Update Regarding Last.fm Integration,Hi everyone, Good news! Following a clarification to Last.fm's API policy, core scrobbling and authentication endpoints will remain free to use. Because of this, the Last.fm Integration feature will stay in the app! The only minor change is that Last.fm profile pictures will no longer be displayed, as fetching user profile data now requires Last.fm Pro. Thank you so much for your continued support!
+IMPO=Important Update Regarding Last.fm Integration,Hi everyone, Good news! Following a clarification to Last.fm's API policy, core scrobbling and authentication endpoints will remain free to use. Because of this, the Last.fm Integration feature will stay in the app! The only minor change is that Last.fm profile pictures will no longer be displayed, as fetching user profile data now requires Last.fm Pro. Meaning, from now on, If you connect to Last.fm, you will get the Last.fm logo as an avatar instead of your profile picture. Thank you so much for your continued support! Use code 'LASTFM' to get 88 Fest-Coins for free. Want more? try 'DEMOGIFT' and 'FINDFLIX' too!
 -
 MEMORY=NO
 -
-CODES=DEMOGIFT-25-31.12.2026, FINDFLIX-26-1.3.2027
+CODES=DEMOGIFT-25-1.1.2027, FINDFLIX-26-1.3.2027, LASTFM-88-1.1.2027
 -
 SPOT=
 -
