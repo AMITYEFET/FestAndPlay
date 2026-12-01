@@ -1,4 +1,4 @@
-IMPO=Important Update Regarding Last.fm Integration,Hi everyone! Due to a recent policy change by Last.fm, accessing their API now requires a paid subscription (Last.fm Pro). Because this is a non-commercial passion project, we will be removing the Last.fm Integration feature in our upcoming update. Thank you so much for your understanding and continued support!
+IMPO=Important Update Regarding Last.fm Integration,Hi everyone, Good news! Following a clarification to Last.fm's API policy, core scrobbling and authentication endpoints will remain free to use. Because of this, the Last.fm Integration feature will stay in the app! The only minor change is that Last.fm profile pictures will no longer be displayed, as fetching user profile data now requires Last.fm Pro. Thank you so much for your continued support!
 -
 MEMORY=NO
 -
